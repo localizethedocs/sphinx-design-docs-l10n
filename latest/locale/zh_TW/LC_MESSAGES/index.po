@@ -137,7 +137,7 @@ msgstr ""
 
 #: ../../../index.md:146
 msgid "Steps"
-msgstr ""
+msgstr "步驟"
 
 #: ../../../index.md:150
 msgid "Numbered, visually-connected procedures."

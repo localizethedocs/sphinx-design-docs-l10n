@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../steps.md:3
 msgid "Steps"
-msgstr ""
+msgstr "步驟"
 
 #: ../../../steps.md:5
 msgid ""
@@ -51,7 +51,7 @@ msgstr ""
 
 #: ../../../steps.md:21
 msgid "You are ready to use the components."
-msgstr ""
+msgstr "您已準備好使用這些組件。"
 
 #: ../../../steps.md:0
 msgid "Syntax"
@@ -113,7 +113,7 @@ msgstr ""
 
 #: ../../../steps.md:48
 msgid "Titled and untitled steps"
-msgstr ""
+msgstr "有題名與無題名的步驟"
 
 #: ../../../steps.md:50
 msgid ""
@@ -127,11 +127,11 @@ msgstr ""
 
 #: ../../../steps.md:56
 msgid "Content for the titled step."
-msgstr ""
+msgstr "有題名步驟的內容。"
 
 #: ../../../steps.md:60
 msgid "A step with no title — just numbered content."
-msgstr ""
+msgstr "無標題的步驟——僅有編號內容。"
 
 #: ../../../steps.md:64
 msgid "Numbering offset"
@@ -154,7 +154,7 @@ msgstr ""
 
 #: ../../../steps.md:0
 msgid "Fifth step"
-msgstr ""
+msgstr "第五步"
 
 #: ../../../steps.md:78
 msgid "And continue from there."
@@ -174,7 +174,7 @@ msgstr ""
 
 #: ../../../steps.md:0
 msgid "Prepare"
-msgstr ""
+msgstr "準備"
 
 #: ../../../steps.md:93
 msgid "The colour applies to every marker in the set."
@@ -182,7 +182,7 @@ msgstr ""
 
 #: ../../../steps.md:0
 msgid "Deploy"
-msgstr ""
+msgstr "部署"
 
 #: ../../../steps.md:97
 msgid "Ship it."
