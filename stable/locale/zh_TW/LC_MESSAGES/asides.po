@@ -247,7 +247,7 @@ msgstr ""
 
 #: ../../../asides.md:158
 msgid "`aside` options"
-msgstr ""
+msgstr "`aside` 選項"
 
 #: ../../../asides.md:160
 msgid "align"

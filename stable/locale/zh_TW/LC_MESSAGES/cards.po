@@ -421,7 +421,7 @@ msgstr ""
 
 #: ../../../cards.md:228
 msgid "Aligning cards"
-msgstr ""
+msgstr "對齊卡片"
 
 #: ../../../cards.md:230
 msgid ""
