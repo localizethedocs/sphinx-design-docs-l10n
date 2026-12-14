@@ -343,7 +343,7 @@ msgstr ""
 
 #: ../../../grids.md:260
 msgid "content"
-msgstr ""
+msgstr "內容"
 
 #: ../../../grids.md:264
 msgid "Item 1.2"
@@ -352,7 +352,7 @@ msgstr ""
 #: ../../../grids.md:266 ../../../grids.md:281 ../../../grids.md:287
 #: ../../../grids.md:293
 msgid "Content"
-msgstr ""
+msgstr "內容"
 
 #: ../../../grids.md:279
 msgid "Item 2.1"
@@ -593,7 +593,7 @@ msgstr ""
 
 #: ../../../grids.md:369
 msgid "`grid-item-card` options"
-msgstr ""
+msgstr "`grid-item-card` 選項"
 
 #: ../../../grids.md:383
 msgid "class-item"

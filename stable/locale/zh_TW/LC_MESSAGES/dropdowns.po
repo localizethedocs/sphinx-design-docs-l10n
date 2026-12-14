@@ -175,7 +175,7 @@ msgstr ""
 
 #: ../../../dropdowns.md:114
 msgid "`dropdown` options"
-msgstr ""
+msgstr "`dropdown` 選項"
 
 #: ../../../dropdowns.md:116
 msgid "open"
@@ -249,7 +249,7 @@ msgstr ""
 
 #: ../../../dropdowns.md:143
 msgid "class-title"
-msgstr ""
+msgstr "class-title"
 
 #: ../../../dropdowns.md:144
 msgid "Additional CSS classes for the title element."
@@ -257,7 +257,7 @@ msgstr ""
 
 #: ../../../dropdowns.md:146
 msgid "class-body"
-msgstr ""
+msgstr "class-body"
 
 #: ../../../dropdowns.md:147
 msgid "Additional CSS classes for the body element."

@@ -428,7 +428,7 @@ msgstr ""
 
 #: ../../../tabs.md:299
 msgid "`tab-set` options"
-msgstr ""
+msgstr "`tab-set` 選項"
 
 #: ../../../tabs.md:301 ../../../tabs.md:315
 msgid "orientation"
@@ -456,7 +456,7 @@ msgstr ""
 
 #: ../../../tabs.md:310
 msgid "`tab-set-code` options"
-msgstr ""
+msgstr "`tab-set-code` 選項"
 
 #: ../../../tabs.md:312
 msgid "no-sync"
@@ -488,7 +488,7 @@ msgstr ""
 
 #: ../../../tabs.md:327
 msgid "`tab-item` options"
-msgstr ""
+msgstr "`tab-item` 選項"
 
 #: ../../../tabs.md:329
 msgid "selected"

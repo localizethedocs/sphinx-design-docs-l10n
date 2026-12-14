@@ -297,7 +297,7 @@ msgstr ""
 
 #: ../../../asides.md:178
 msgid "class-title"
-msgstr ""
+msgstr "class-title"
 
 #: ../../../asides.md:179
 msgid "Additional CSS classes for the title element."
@@ -305,7 +305,7 @@ msgstr ""
 
 #: ../../../asides.md:181
 msgid "class-body"
-msgstr ""
+msgstr "class-body"
 
 #: ../../../asides.md:182
 msgid "Additional CSS classes for the body element."
