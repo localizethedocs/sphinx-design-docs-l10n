@@ -265,7 +265,7 @@ msgstr ""
 
 #: ../../../steps.md:141
 msgid "class-title"
-msgstr ""
+msgstr "class-title"
 
 #: ../../../steps.md:142
 msgid "Additional CSS classes for the title element."

@@ -19,7 +19,7 @@ msgstr ""
 
 #: ../../../cards.md:3
 msgid "Cards"
-msgstr ""
+msgstr "卡片"
 
 #: ../../../cards.md:5
 msgid ""
@@ -168,7 +168,7 @@ msgstr ""
 #: ../../../cards.md:127 ../../../cards.md:142 ../../../cards.md:238
 #: ../../../cards.md:246 ../../../cards.md:254
 msgid "Content"
-msgstr ""
+msgstr "內容"
 
 #: ../../../cards.md:154
 msgid ""
@@ -431,15 +431,15 @@ msgstr ""
 
 #: ../../../cards.md:233
 msgid "Align Center"
-msgstr ""
+msgstr "置中對齊"
 
 #: ../../../cards.md:241
 msgid "Align Right"
-msgstr ""
+msgstr "靠右對齊"
 
 #: ../../../cards.md:249
 msgid "Align Left"
-msgstr ""
+msgstr "靠左對齊"
 
 #: ../../../cards.md:259
 msgid "Card carousels"
@@ -460,31 +460,31 @@ msgstr ""
 
 #: ../../../cards.md:268
 msgid "card 1"
-msgstr ""
+msgstr "卡片 1"
 
 #: ../../../cards.md:269 ../../../cards.md:274
 msgid "content"
-msgstr ""
+msgstr "內容"
 
 #: ../../../cards.md:271
 msgid "card 2"
-msgstr ""
+msgstr "卡片 2"
 
 #: ../../../cards.md:276
 msgid "card 3"
-msgstr ""
+msgstr "卡片 3"
 
 #: ../../../cards.md:278
 msgid "card 4"
-msgstr ""
+msgstr "卡片 4"
 
 #: ../../../cards.md:280
 msgid "card 5"
-msgstr ""
+msgstr "卡片 5"
 
 #: ../../../cards.md:282
 msgid "card 6"
-msgstr ""
+msgstr "卡片 6"
 
 #: ../../../cards.md:289
 msgid ""
@@ -508,6 +508,25 @@ msgid ""
 ":::\n"
 "::::\n"
 msgstr ""
+"::::{card-carousel} 2\n"
+"\n"
+":::{card} 卡片 1\n"
+"內容\n"
+":::\n"
+":::{card} 卡片 2\n"
+"較長\n"
+"\n"
+"內容\n"
+":::\n"
+":::{card} 卡片 3\n"
+":::\n"
+":::{card} 卡片 4\n"
+":::\n"
+":::{card} 卡片 5\n"
+":::\n"
+":::{card} 卡片 6\n"
+":::\n"
+"::::\n"
 
 #: ../../../cards.md:292
 msgid ""
@@ -531,6 +550,25 @@ msgid ""
 "\n"
 "    .. card:: card 6\n"
 msgstr ""
+".. card-carousel:: 2\n"
+"\n"
+"    .. card:: 卡片 1\n"
+"\n"
+"        內容\n"
+"\n"
+"    .. card:: 卡片 2\n"
+"\n"
+"        Longer\n"
+"\n"
+"        內容\n"
+"\n"
+"    .. card:: 卡片 3\n"
+"\n"
+"    .. card:: 卡片 4\n"
+"\n"
+"    .. card:: 卡片 5\n"
+"\n"
+"    .. card:: 卡片 6\n"
 
 #: ../../../cards.md:300
 msgid "`card` options"
@@ -538,7 +576,7 @@ msgstr "`card` 選項"
 
 #: ../../../cards.md:302
 msgid "width"
-msgstr ""
+msgstr "width"
 
 #: ../../../cards.md:303
 msgid ""
@@ -547,7 +585,7 @@ msgstr ""
 
 #: ../../../cards.md:305
 msgid "margin"
-msgstr ""
+msgstr "margin"
 
 #: ../../../cards.md:306
 msgid ""
@@ -604,7 +642,7 @@ msgstr ""
 
 #: ../../../cards.md:327
 msgid "link-type"
-msgstr ""
+msgstr "link-type"
 
 #: ../../../cards.md:328
 msgid "Type of link: `url` (default), `ref`, `doc`, `any`."
@@ -612,7 +650,7 @@ msgstr ""
 
 #: ../../../cards.md:330
 msgid "link-alt"
-msgstr ""
+msgstr "link-alt"
 
 #: ../../../cards.md:331
 msgid "Alternative text for the link (that will be used by screen-readers)."
@@ -620,7 +658,7 @@ msgstr ""
 
 #: ../../../cards.md:333
 msgid "link-new-tab"
-msgstr ""
+msgstr "link-new-tab"
 
 #: ../../../cards.md:334
 msgid ""
@@ -637,7 +675,7 @@ msgstr ""
 
 #: ../../../cards.md:344
 msgid "shadow"
-msgstr ""
+msgstr "shadow"
 
 #: ../../../cards.md:345
 msgid ""
@@ -646,7 +684,7 @@ msgstr ""
 
 #: ../../../cards.md:347
 msgid "header"
-msgstr ""
+msgstr "header"
 
 #: ../../../cards.md:348
 msgid ""
@@ -656,7 +694,7 @@ msgstr ""
 
 #: ../../../cards.md:351
 msgid "footer"
-msgstr ""
+msgstr "footer"
 
 #: ../../../cards.md:352
 msgid ""
@@ -666,7 +704,7 @@ msgstr ""
 
 #: ../../../cards.md:355
 msgid "class-card"
-msgstr ""
+msgstr "class-card"
 
 #: ../../../cards.md:356
 msgid "Additional CSS classes for the card container element."
@@ -674,7 +712,7 @@ msgstr ""
 
 #: ../../../cards.md:358
 msgid "class-header"
-msgstr ""
+msgstr "class-header"
 
 #: ../../../cards.md:359
 msgid "Additional CSS classes for the header element."
@@ -682,7 +720,7 @@ msgstr ""
 
 #: ../../../cards.md:361
 msgid "class-body"
-msgstr ""
+msgstr "class-body"
 
 #: ../../../cards.md:362
 msgid "Additional CSS classes for the body element."
@@ -690,7 +728,7 @@ msgstr ""
 
 #: ../../../cards.md:364
 msgid "class-title"
-msgstr ""
+msgstr "class-title"
 
 #: ../../../cards.md:365
 msgid "Additional CSS classes for the title element."
@@ -698,7 +736,7 @@ msgstr ""
 
 #: ../../../cards.md:367
 msgid "class-footer"
-msgstr ""
+msgstr "class-footer"
 
 #: ../../../cards.md:368
 msgid "Additional CSS classes for the footer element."
@@ -706,7 +744,7 @@ msgstr ""
 
 #: ../../../cards.md:370
 msgid "class-img-top"
-msgstr ""
+msgstr "class-img-top"
 
 #: ../../../cards.md:371
 msgid "Additional CSS classes for the top image (if present)."
@@ -714,7 +752,7 @@ msgstr ""
 
 #: ../../../cards.md:373
 msgid "class-img-bottom"
-msgstr ""
+msgstr "class-img-bottom"
 
 #: ../../../cards.md:374
 msgid "Additional CSS classes for the bottom image (if present)."
