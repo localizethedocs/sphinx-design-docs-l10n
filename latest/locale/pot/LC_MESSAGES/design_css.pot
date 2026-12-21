@@ -8,10 +8,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Sphinx Design latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 08:43+0000\n"
+"POT-Creation-Date: 2026-12-21 17:34+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -140,7 +141,7 @@ msgstr ""
 msgid "Enforced by"
 msgstr ""
 
-#: ../../../design_css.md:69
+#: ../../../design_css.md:71
 msgid ""
 "Every `style/*.css` file is registered in `ASSEMBLY` (and vice versa, "
 "including generator functions)"
@@ -150,7 +151,7 @@ msgstr ""
 msgid "`generate_css.py` fails the build on any drift, in either direction"
 msgstr ""
 
-#: ../../../design_css.md:71
+#: ../../../design_css.md:72
 msgid "`design.toml` is well-formed (keys, types, no unknown fields)"
 msgstr ""
 
@@ -158,35 +159,35 @@ msgstr ""
 msgid "schema validation on every generator run, naming the offending key"
 msgstr ""
 
-#: ../../../design_css.md:72
+#: ../../../design_css.md:73
 msgid "The committed artifact is never stale"
 msgstr ""
 
-#: ../../../design_css.md:72
+#: ../../../design_css.md:73
 msgid ""
 "the `css` pre-commit hook (also triggered by generator changes) and `tests/"
 "test_css.py::test_artifact_is_up_to_date` in CI"
 msgstr ""
 
-#: ../../../design_css.md:73
+#: ../../../design_css.md:74
 msgid "The artifact always parses as valid CSS"
 msgstr ""
 
-#: ../../../design_css.md:73
+#: ../../../design_css.md:74
 msgid "`test_artifact_parses_cleanly` (tinycss2, zero error nodes)"
 msgstr ""
 
-#: ../../../design_css.md:74
+#: ../../../design_css.md:75
 msgid "Generated utility families exactly match the token data"
 msgstr ""
 
-#: ../../../design_css.md:74
+#: ../../../design_css.md:75
 msgid ""
 "`test_generated_family_counts_match_design_toml` (rule counts derived from "
 "`design.toml` arithmetic)"
 msgstr ""
 
-#: ../../../design_css.md:75
+#: ../../../design_css.md:76
 msgid "The `color-mix()` shade always follows its static fallback"
 msgstr ""
 
@@ -194,17 +195,17 @@ msgstr ""
 msgid "`test_highlight_uses_runtime_color_mix`"
 msgstr ""
 
-#: ../../../design_css.md:76
+#: ../../../design_css.md:77
 msgid "Output is byte-deterministic (across runs, Python versions, platforms)"
 msgstr ""
 
-#: ../../../design_css.md:76
+#: ../../../design_css.md:77
 msgid ""
 "stdlib + frozen `rcssmin`, `Decimal` rounding, explicit ordering; "
 "`.gitattributes` pins the artifact to LF"
 msgstr ""
 
-#: ../../../design_css.md:77
+#: ../../../design_css.md:78
 msgid "Migrations/restructurings preserve rule sets *and* cascade order"
 msgstr ""
 

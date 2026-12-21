@@ -8,10 +8,11 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Sphinx Design latest\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-22 08:43+0000\n"
+"POT-Creation-Date: 2026-12-21 17:34+0000\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -114,7 +115,7 @@ msgstr ""
 msgid "Description"
 msgstr ""
 
-#: ../../../get_started.md:43
+#: ../../../get_started.md:45
 msgid "`sd_custom_directives`"
 msgstr ""
 
@@ -130,7 +131,7 @@ msgstr ""
 msgid "Custom directives, inheriting from sphinx-design ones"
 msgstr ""
 
-#: ../../../get_started.md:45
+#: ../../../get_started.md:46
 msgid "`sd_fontawesome_source`"
 msgstr ""
 
@@ -149,7 +150,7 @@ msgid ""
 "you/your theme) or \"cdn\""
 msgstr ""
 
-#: ../../../get_started.md:46
+#: ../../../get_started.md:47
 msgid "`sd_fontawesome_cdn_url`"
 msgstr ""
 
@@ -162,7 +163,7 @@ msgstr ""
 msgid "FontAwesome CSS URL to add when sd_fontawesome_source=\"cdn\""
 msgstr ""
 
-#: ../../../get_started.md:47
+#: ../../../get_started.md:48
 msgid "`sd_fontawesome_version`"
 msgstr ""
 
@@ -176,7 +177,7 @@ msgid ""
 "role name emitted verbatim), \"4\", \"5\" or \"6\""
 msgstr ""
 
-#: ../../../get_started.md:48
+#: ../../../get_started.md:49
 msgid "`sd_fontawesome_latex`"
 msgstr ""
 
@@ -194,7 +195,7 @@ msgid ""
 "\"fontawesome\", or \"fontawesome5\""
 msgstr ""
 
-#: ../../../get_started.md:49
+#: ../../../get_started.md:50
 msgid "`sd_tabs_storage_prefix`"
 msgstr ""
 
@@ -208,7 +209,7 @@ msgid ""
 "string disables persistence)"
 msgstr ""
 
-#: ../../../get_started.md:50
+#: ../../../get_started.md:51
 msgid "`sd_card_legacy_separators`"
 msgstr ""
 
