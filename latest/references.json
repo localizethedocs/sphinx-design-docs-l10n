@@ -37,9 +37,9 @@
     "branch" : "main",
     "commit" : 
     {
-      "date" : "2026-11-10 18:10:51 +0100",
-      "hash" : "fcaa5b34945a1ce06de1fcc514b0f22f64403a73",
-      "title" : "\ud83d\ude80 RELEASE: v0.8.0 (#317)"
+      "date" : "2026-12-15 16:49:53 +0100",
+      "hash" : "c5e365acc702a2ecc596a28713f68bef0c653d7b",
+      "title" : "\ud83d\udc1b Render dropdown directives as admonitions in LaTeX output (#328)"
     }
   },
   "type" : "branch",
